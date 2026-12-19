@@ -27,6 +27,7 @@ def main() -> None:
     for token in ("BUG:", "3-year-old", "random chess",
                   "keep her busy", "400 points"):
         assert token in TEXT
+    assert len(TEXT.split()) == 20
     assert TEXT.endswith("above me.")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
